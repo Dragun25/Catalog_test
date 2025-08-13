@@ -1,0 +1,27 @@
+<svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sportsGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a8edea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fed6e3;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="300" height="200" fill="url(#sportsGrad)" opacity="0.1"/>
+  
+  <!-- Football -->
+  <g transform="translate(150,100)">
+    <ellipse cx="0" cy="0" rx="25" ry="15" fill="url(#sportsGrad)" opacity="0.4"/>
+    <path d="M-15,-8 Q0,-12 15,-8" stroke="url(#sportsGrad)" stroke-width="2" fill="none" opacity="0.6"/>
+    <path d="M-15,8 Q0,12 15,8" stroke="url(#sportsGrad)" stroke-width="2" fill="none" opacity="0.6"/>
+    <line x1="0" y1="-15" x2="0" y2="15" stroke="url(#sportsGrad)" stroke-width="2" opacity="0.6"/>
+    
+    <!-- Shoe -->
+    <g transform="translate(-40,20)">
+      <path d="M0,0 Q15,-5 30,0 Q35,5 30,10 L5,10 Q0,5 0,0" fill="url(#sportsGrad)" opacity="0.3"/>
+      <circle cx="8" cy="5" r="2" fill="url(#sportsGrad)" opacity="0.5"/>
+      <circle cx="15" cy="5" r="2" fill="url(#sportsGrad)" opacity="0.5"/>
+      <circle cx="22" cy="5" r="2" fill="url(#sportsGrad)" opacity="0.5"/>
+    </g>
+  </g>
+  
+  <text x="150" y="170" font-family="Arial, sans-serif" font-size="14" fill="#a8edea" text-anchor="middle" opacity="0.8">Sports</text>
+</svg>
